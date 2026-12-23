@@ -47,38 +47,6 @@ developer-portfolio/
 └── README.md
 ```
 
-## Local Setup
-
-1. Clone this repository or open the `developer-portfolio/` folder:
-
-   ```bash
-   git clone https://github.com/samarthofficial14-byte/Portfolio.git
-   cd Portfolio
-   ```
-
-2. Open `index.html` directly in your browser, **or** serve it locally for accurate clipboard and anchor behavior:
-
-   ```bash
-   # Using Python 3
-   python -m http.server 8000
-   ```
-
-   Then visit `http://localhost:8000`.
-
-   *(Alternatively, use the VS Code Live Server extension.)*
-
-
-## Deployment
-
-### GitHub
-
-1. Create a new empty repository named `Portfolio` under [`samarthofficial14-byte`](https://github.com/samarthofficial14-byte).
-2. From inside the project folder, run:
-
-   ```bash
-   git remote add origin https://github.com/samarthofficial14-byte/Portfolio.git
-   git branch -M main
-   git push -u origin main
    ```
 
 
