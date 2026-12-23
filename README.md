@@ -67,12 +67,9 @@ developer-portfolio/
 
    *(Alternatively, use the VS Code Live Server extension.)*
 
-## Personalizing Remaining Placeholders
+## Optional Customization
 
-Before submitting your live URL, update these optional placeholders in `index.html`:
-
-- **Live Demo links (`#projects`)**: Replace the `#` links once your projects are deployed.
-- **Project thumbnails (`assets/images/`)**: Optionally swap the monochrome SVGs with real 16:9 screenshots.
+- **Project thumbnails (`assets/images/`)**: Swap the monochrome SVGs with real 16:9 screenshots whenever desired.
 
 ## Deployment
 
