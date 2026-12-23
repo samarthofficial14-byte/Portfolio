@@ -52,8 +52,8 @@ developer-portfolio/
 1. Clone this repository or open the `developer-portfolio/` folder:
 
    ```bash
-   git clone https://github.com/samarthofficial14-byte/developer-portfolio.git
-   cd developer-portfolio
+   git clone https://github.com/samarthofficial14-byte/Portfolio.git
+   cd Portfolio
    ```
 
 2. Open `index.html` directly in your browser, **or** serve it locally for accurate clipboard and anchor behavior:
@@ -75,11 +75,11 @@ developer-portfolio/
 
 ### GitHub
 
-1. Create a new empty repository named `developer-portfolio` under [`samarthofficial14-byte`](https://github.com/samarthofficial14-byte).
-2. From inside `developer-portfolio/`, run:
+1. Create a new empty repository named `Portfolio` under [`samarthofficial14-byte`](https://github.com/samarthofficial14-byte).
+2. From inside the project folder, run:
 
    ```bash
-   git remote add origin https://github.com/samarthofficial14-byte/developer-portfolio.git
+   git remote add origin https://github.com/samarthofficial14-byte/Portfolio.git
    git branch -M main
    git push -u origin main
    ```
@@ -90,7 +90,7 @@ developer-portfolio/
 
 #### Option A: Vercel Web Dashboard (Recommended)
 1. Sign in to [Vercel](https://vercel.com) with your GitHub account.
-2. Click **Add New → Project** and import `samarthofficial14-byte/developer-portfolio`.
+2. Click **Add New → Project** and import `samarthofficial14-byte/Portfolio`.
 3. Keep **Framework Preset** as **Other** and **Root Directory** as `./` (no build command or output directory needed).
 4. Click **Deploy**. Every push to `main` will automatically redeploy.
 
