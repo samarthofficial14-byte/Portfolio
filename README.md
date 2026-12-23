@@ -67,9 +67,6 @@ developer-portfolio/
 
    *(Alternatively, use the VS Code Live Server extension.)*
 
-## Optional Customization
-
-- **Project thumbnails (`assets/images/`)**: Swap the monochrome SVGs with real 16:9 screenshots whenever desired.
 
 ## Deployment
 
@@ -84,20 +81,6 @@ developer-portfolio/
    git push -u origin main
    ```
 
-3. *(Optional)* Enable **GitHub Pages** via **Settings → Pages → Build and deployment → Deploy from a branch** (`main` / `(root)`).
 
-### Vercel
 
-#### Option A: Vercel Web Dashboard (Recommended)
-1. Sign in to [Vercel](https://vercel.com) with your GitHub account.
-2. Click **Add New → Project** and import `samarthofficial14-byte/Portfolio`.
-3. Keep **Framework Preset** as **Other** and **Root Directory** as `./` (no build command or output directory needed).
-4. Click **Deploy**. Every push to `main` will automatically redeploy.
 
-#### Option B: Vercel CLI
-```bash
-npm i -g vercel
-cd developer-portfolio
-vercel login
-vercel --prod
-```
