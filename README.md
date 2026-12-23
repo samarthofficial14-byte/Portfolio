@@ -9,8 +9,8 @@ Designed for clarity, restraint, and fast loading—using pure semantic HTML5, m
 - **Graphite & Platinum Design System**: Dark alternating surface bands (`#17191D`, `#1C1F24`, `#21252B`), hairline borders (`#292D33` brightening to `#8D939C` on hover), high-contrast text (`#E5E7EB`, `#C0C3C8`, `#8D939C`), and platinum accents (`#D1D5DB`). No neon colors, glowing borders, heavy gradients, or fake skill percentage bars.
 - **Swiss Horizontal Grid Typography**: `Inter` for headings and body copy paired with `JetBrains Mono` for numbered section eyebrows (`01 / ABOUT` through `05 / CONTACT`).
 - **Responsive Navigation & Breakpoints**:
-  - **Desktop (`>= 1024px`)**: Centered `1200px` max-width container, full sticky top nav, 4/8 split for About, Education, and Contact, 3-column Skills grid, and 2-column equal-height Projects grid.
-  - **Tablet (`768px–1023px`)**: Compact spacing, streamlined nav spacing, and balanced 2+1 Skills layout.
+  - **Desktop (`>= 1024px`)**: Centered `1200px` max-width container, full sticky top nav, 4/8 split for About, Education, and Contact, balanced 3+2 Skills grid, and 2-column equal-height Projects grid.
+  - **Tablet (`768px–1023px`)**: Compact spacing, streamlined nav spacing, and balanced 2+2+1 Skills layout.
   - **Mobile (`< 768px`)**: Stacked single-column layout, `20px` horizontal padding, and an accessible hamburger drawer (`aria-expanded`) that auto-closes on link click, `Escape`, or resize.
 - **Accessible Interactions**: Skip-to-content link, crisp platinum `:focus-visible` rings, `IntersectionObserver` active section highlighting, reduced-motion-aware smooth anchor scrolling, `prefers-reduced-motion: reduce` support, and a one-click copy-email helper with `aria-live="polite"` status feedback.
 

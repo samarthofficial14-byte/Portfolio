@@ -567,37 +567,62 @@ button {
 }
 
 /* ==========================================================================
-   02 / Technical Skills (3-column)
+   02 / Technical Skills (Balanced 3 + 2 Swiss Grid)
    ========================================================================== */
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 24px;
 }
 
 .skill-card {
+  grid-column: span 2;
   padding: 28px;
   display: flex;
   flex-direction: column;
   height: 100%;
 }
 
+.skills-grid > .skill-card:nth-child(n + 4) {
+  grid-column: span 3;
+}
+
 .skill-card .card-top {
   flex-direction: column;
   align-items: flex-start;
   gap: 6px;
-  margin-bottom: 10px;
+  margin-bottom: 18px;
 }
 
-.card-desc {
+.skill-list {
+  border-top: 1px solid var(--border-subtle);
+}
+
+.skill-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding-block: 11px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.skill-item:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.skill-name {
   font-size: 0.9375rem;
-  line-height: 1.6;
-  color: var(--text-muted);
-  margin-bottom: 22px;
+  font-weight: 500;
+  line-height: 1.45;
+  color: var(--text-primary);
 }
 
-.skill-card .tag-list {
-  margin-top: auto;
+.skill-note {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  line-height: 1.4;
+  color: var(--text-muted);
 }
 
 /* ==========================================================================
@@ -903,6 +928,11 @@ button {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .skill-card,
+  .skills-grid > .skill-card:nth-child(n + 4) {
+    grid-column: auto;
+  }
+
   .skills-grid > .skill-card:last-child {
     grid-column: 1 / -1;
   }
@@ -969,6 +999,12 @@ button {
   .projects-grid,
   .facts-grid {
     grid-template-columns: 1fr;
+  }
+
+  .skill-card,
+  .skills-grid > .skill-card:nth-child(n + 4),
+  .skills-grid > .skill-card:last-child {
+    grid-column: span 1;
   }
 
   .skill-card,
