@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Flash-Flood-Prediction data schematic</title>
+  <desc>Monochrome contour and rainfall-threshold graph representing the Flash-Flood-Prediction ML project.</desc>
+
+  <!-- Canvas -->
+  <rect width="640" height="360" fill="#17191D"/>
+
+  <!-- Subtle Swiss background grid -->
+  <g stroke="#21252B" stroke-width="1">
+    <line x1="80" y1="0" x2="80" y2="360"/>
+    <line x1="160" y1="0" x2="160" y2="360"/>
+    <line x1="240" y1="0" x2="240" y2="360"/>
+    <line x1="320" y1="0" x2="320" y2="360"/>
+    <line x1="400" y1="0" x2="400" y2="360"/>
+    <line x1="480" y1="0" x2="480" y2="360"/>
+    <line x1="560" y1="0" x2="560" y2="360"/>
+    <line x1="0" y1="60" x2="640" y2="60"/>
+    <line x1="0" y1="120" x2="640" y2="120"/>
+    <line x1="0" y1="180" x2="640" y2="180"/>
+    <line x1="0" y1="240" x2="640" y2="240"/>
+    <line x1="0" y1="300" x2="640" y2="300"/>
+  </g>
+
+  <!-- Outer panel -->
+  <rect x="64" y="48" width="512" height="264" rx="4" fill="#1C1F24" stroke="#292D33" stroke-width="1.5"/>
+
+  <!-- Header strip -->
+  <line x1="64" y1="80" x2="576" y2="80" stroke="#292D33" stroke-width="1"/>
+  <text x="84" y="68" fill="#8D939C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.2">FLASH-FLOOD-PREDICTION // HYDROGRAPH</text>
+  <text x="556" y="68" text-anchor="end" fill="#8D939C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">02</text>
+
+  <!-- Horizontal reference lines inside chart -->
+  <g stroke="#292D33" stroke-width="1">
+    <line x1="100" y1="120" x2="544" y2="120"/>
+    <line x1="100" y1="164" x2="544" y2="164"/>
+    <line x1="100" y1="208" x2="544" y2="208"/>
+    <line x1="100" y1="252" x2="544" y2="252"/>
+  </g>
+
+  <!-- Threshold dashed line -->
+  <line x1="100" y1="142" x2="544" y2="142" stroke="#D1D5DB" stroke-width="1" stroke-dasharray="5 5"/>
+  <text x="104" y="135" fill="#D1D5DB" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" letter-spacing="0.8">RISK_THRESHOLD</text>
+
+  <!-- Precipitation bars -->
+  <g fill="#292D33">
+    <rect x="120" y="236" width="14" height="16"/>
+    <rect x="156" y="228" width="14" height="24"/>
+    <rect x="192" y="218" width="14" height="34"/>
+    <rect x="228" y="202" width="14" height="50"/>
+    <rect x="264" y="182" width="14" height="70"/>
+    <rect x="300" y="156" width="14" height="96"/>
+    <rect x="336" y="148" width="14" height="104"/>
+    <rect x="372" y="176" width="14" height="76"/>
+    <rect x="408" y="200" width="14" height="52"/>
+    <rect x="444" y="216" width="14" height="36"/>
+    <rect x="480" y="228" width="14" height="24"/>
+    <rect x="516" y="238" width="14" height="14"/>
+  </g>
+
+  <!-- Subtle topographic contour / secondary model curve -->
+  <path d="M100 246 C150 244, 190 232, 232 214 C274 196, 304 166, 342 162 C380 158, 412 198, 456 222 C490 240, 520 246, 544 248" stroke="#8D939C" stroke-width="1.25" stroke-dasharray="3 3"/>
+
+  <!-- Primary predicted runoff curve -->
+  <path d="M100 242 C148 238, 186 224, 224 200 C262 176, 294 128, 336 126 C378 124, 408 180, 448 212 C482 238, 514 242, 544 244" stroke="#E5E7EB" stroke-width="2"/>
+
+  <!-- Peak marker -->
+  <circle cx="336" cy="126" r="4" fill="#17191D" stroke="#E5E7EB" stroke-width="1.75"/>
+  <line x1="336" y1="104" x2="336" y2="122" stroke="#8D939C" stroke-width="1"/>
+  <rect x="344" y="96" width="84" height="18" rx="2" fill="#21252B" stroke="#8D939C" stroke-width="1"/>
+  <text x="386" y="108" text-anchor="middle" fill="#E5E7EB" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5">PEAK_FORECAST</text>
+
+  <!-- Axis ticks and footer metadata -->
+  <g fill="#8D939C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5">
+    <text x="100" y="274">T+0h</text>
+    <text x="212" y="274">T+6h</text>
+    <text x="324" y="274">T+12h</text>
+    <text x="436" y="274">T+18h</text>
+    <text x="544" y="274" text-anchor="end">T+24h</text>
+  </g>
+  <line x1="84" y1="286" x2="556" y2="286" stroke="#292D33" stroke-width="1"/>
+  <text x="84" y="301" fill="#8D939C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" letter-spacing="0.8">MODEL: ML CLASSIFIER</text>
+  <text x="556" y="301" text-anchor="end" fill="#8D939C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" letter-spacing="0.8">FEATURES: RAINFALL / TERRAIN / RUNOFF</text>
+
+  <!-- Corner crosshairs -->
+  <g stroke="#8D939C" stroke-width="1">
+    <line x1="24" y1="24" x2="36" y2="24"/>
+    <line x1="24" y1="24" x2="24" y2="36"/>
+    <line x1="616" y1="336" x2="604" y2="336"/>
+    <line x1="616" y1="336" x2="616" y2="324"/>
+  </g>
+</svg>

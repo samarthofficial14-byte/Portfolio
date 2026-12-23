@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Study-Mate-AI interface schematic</title>
+  <desc>Monochrome architectural grid thumbnail representing the Study-Mate-AI study assistant project.</desc>
+
+  <!-- Canvas -->
+  <rect width="640" height="360" fill="#17191D"/>
+
+  <!-- Subtle Swiss background grid -->
+  <g stroke="#21252B" stroke-width="1">
+    <line x1="80" y1="0" x2="80" y2="360"/>
+    <line x1="160" y1="0" x2="160" y2="360"/>
+    <line x1="240" y1="0" x2="240" y2="360"/>
+    <line x1="320" y1="0" x2="320" y2="360"/>
+    <line x1="400" y1="0" x2="400" y2="360"/>
+    <line x1="480" y1="0" x2="480" y2="360"/>
+    <line x1="560" y1="0" x2="560" y2="360"/>
+    <line x1="0" y1="60" x2="640" y2="60"/>
+    <line x1="0" y1="120" x2="640" y2="120"/>
+    <line x1="0" y1="180" x2="640" y2="180"/>
+    <line x1="0" y1="240" x2="640" y2="240"/>
+    <line x1="0" y1="300" x2="640" y2="300"/>
+  </g>
+
+  <!-- Outer window frame -->
+  <rect x="64" y="48" width="512" height="264" rx="4" fill="#1C1F24" stroke="#292D33" stroke-width="1.5"/>
+
+  <!-- Top bar -->
+  <line x1="64" y1="80" x2="576" y2="80" stroke="#292D33" stroke-width="1"/>
+  <circle cx="84" cy="64" r="3" fill="#4B515A"/>
+  <circle cx="96" cy="64" r="3" fill="#4B515A"/>
+  <circle cx="108" cy="64" r="3" fill="#4B515A"/>
+  <text x="128" y="68" fill="#8D939C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.2">STUDY-MATE-AI // WORKSPACE</text>
+  <text x="556" y="68" text-anchor="end" fill="#8D939C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">01</text>
+
+  <!-- Left sidebar pane (notes index) -->
+  <line x1="216" y1="80" x2="216" y2="312" stroke="#292D33" stroke-width="1"/>
+  <rect x="82" y="100" width="116" height="26" rx="2" fill="#21252B" stroke="#8D939C" stroke-width="1"/>
+  <line x1="92" y1="113" x2="156" y2="113" stroke="#D1D5DB" stroke-width="1.5"/>
+  <rect x="82" y="136" width="116" height="22" rx="2" fill="#17191D" stroke="#292D33" stroke-width="1"/>
+  <line x1="92" y1="147" x2="144" y2="147" stroke="#8D939C" stroke-width="1.5"/>
+  <rect x="82" y="168" width="116" height="22" rx="2" fill="#17191D" stroke="#292D33" stroke-width="1"/>
+  <line x1="92" y1="179" x2="162" y2="179" stroke="#8D939C" stroke-width="1.5"/>
+  <rect x="82" y="200" width="116" height="22" rx="2" fill="#17191D" stroke="#292D33" stroke-width="1"/>
+  <line x1="92" y1="211" x2="138" y2="211" stroke="#8D939C" stroke-width="1.5"/>
+
+  <!-- Bottom sidebar status tag -->
+  <line x1="82" y1="268" x2="198" y2="268" stroke="#292D33" stroke-width="1"/>
+  <text x="82" y="286" fill="#8D939C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="0.8">CONTEXT: 4 DOCS</text>
+
+  <!-- Main pane: structured summary & Q&A -->
+  <text x="240" y="108" fill="#8D939C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1">SUMMARY_MODULE</text>
+  <line x1="240" y1="126" x2="430" y2="126" stroke="#D1D5DB" stroke-width="2"/>
+  <line x1="240" y1="142" x2="536" y2="142" stroke="#8D939C" stroke-width="1.5"/>
+  <line x1="240" y1="156" x2="508" y2="156" stroke="#8D939C" stroke-width="1.5"/>
+  <line x1="240" y1="170" x2="468" y2="170" stroke="#8D939C" stroke-width="1.5"/>
+
+  <!-- Divider -->
+  <line x1="240" y1="194" x2="552" y2="194" stroke="#292D33" stroke-width="1"/>
+
+  <!-- Knowledge nodes diagram -->
+  <text x="240" y="216" fill="#8D939C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1">CONCEPT_GRAPH</text>
+  <g stroke="#8D939C" stroke-width="1">
+    <line x1="286" y1="248" x2="366" y2="232"/>
+    <line x1="286" y1="248" x2="366" y2="268"/>
+    <line x1="366" y1="232" x2="454" y2="248"/>
+    <line x1="366" y1="268" x2="454" y2="248"/>
+    <line x1="454" y1="248" x2="528" y2="248"/>
+  </g>
+  <rect x="244" y="238" width="44" height="20" rx="2" fill="#21252B" stroke="#D1D5DB" stroke-width="1"/>
+  <rect x="344" y="222" width="44" height="20" rx="2" fill="#21252B" stroke="#8D939C" stroke-width="1"/>
+  <rect x="344" y="258" width="44" height="20" rx="2" fill="#21252B" stroke="#8D939C" stroke-width="1"/>
+  <rect x="432" y="238" width="44" height="20" rx="2" fill="#21252B" stroke="#D1D5DB" stroke-width="1"/>
+  <rect x="514" y="238" width="38" height="20" rx="2" fill="#D1D5DB"/>
+  <text x="533" y="251" text-anchor="middle" fill="#17191D" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" font-weight="600">Q&amp;A</text>
+
+  <!-- Corner crosshairs -->
+  <g stroke="#8D939C" stroke-width="1">
+    <line x1="24" y1="24" x2="36" y2="24"/>
+    <line x1="24" y1="24" x2="24" y2="36"/>
+    <line x1="616" y1="336" x2="604" y2="336"/>
+    <line x1="616" y1="336" x2="616" y2="324"/>
+  </g>
+</svg>
