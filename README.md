@@ -69,10 +69,10 @@ developer-portfolio/
 
 ## Personalizing Remaining Placeholders
 
-Before submitting your live URL, update these remaining placeholders in `index.html`:
+Before submitting your live URL, update these optional placeholders in `index.html`:
 
 - **Live Demo links (`#projects`)**: Replace the `#` links once your projects are deployed.
-- **LinkedIn & Email (`#contact`)**: Replace `your-username` and `samarth.sagar@example.com` with your real LinkedIn URL and email address.
+- **Project thumbnails (`assets/images/`)**: Optionally swap the monochrome SVGs with real 16:9 screenshots.
 
 ## Deployment
 
